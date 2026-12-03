@@ -1,6 +1,6 @@
 cask "bench-parts" do
-  version "0.7.1"
-  sha256 "a4409a1be4994cba4b758756aaf59352b885c9ed2c964bbb715b9cfcb4d3ca9b"
+  version "0.7.2"
+  sha256 "a594974825327ddc5963a97dbaedd9ec6c9a72dbd595f6e6d8059e74d9d63cd5"
 
   url "https://github.com/IamMrCupp/bench-parts/releases/download/v#{version}/bench-parts-#{version}.dmg"
   name "bench parts"
