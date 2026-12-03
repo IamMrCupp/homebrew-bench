@@ -1,6 +1,6 @@
 cask "benchhud-intake" do
-  version "0.10.2"
-  sha256 "5b6d38ac1416861a00eb2ae351ac72db8ba5fbcb2a7080511746ac516d856583"
+  version "0.10.3"
+  sha256 "a8421a7a8215091c80ff0a9968d85bdedcddec9626ff0c6d76d86c946dd1d5f9"
 
   url "https://github.com/IamMrCupp/benchhud-intake/releases/download/v#{version}/benchhud-intake-#{version}.dmg"
   name "benchhud intake"
