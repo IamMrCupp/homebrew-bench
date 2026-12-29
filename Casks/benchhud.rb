@@ -1,6 +1,6 @@
 cask "benchhud" do
-  version "0.43.0"
-  sha256 "5c4665382f79c4ffdafaa141f2aa4e3f500eb0adefd51b1f052ccc362d3391a6"
+  version "0.43.1"
+  sha256 "6cd591f523840dea11538081cbf27fd108d4175df4eb8afdc61dabc2759dc1a0"
 
   url "https://github.com/IamMrCupp/benchhud/releases/download/v#{version}/benchhud-#{version}.dmg"
   name "benchhud"
